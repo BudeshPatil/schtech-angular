@@ -1,0 +1,57 @@
+<div class="container-fluid vh-100 d-flex justify-content-center align-items-center">
+  <div class="card shadow p-4" style="width: 450px;">
+    <h2 class="text-center mb-4">Login with OTP</h2>
+
+    <form [formGroup]="loginForm">
+
+      <!-- Phone Number -->
+      <div class="mb-3">
+        <label class="form-label">Phone Number</label>
+        <input
+          type="text"
+          class="form-control"
+          formControlName="phoneNumber"
+          placeholder="Enter Phone Number"
+          [readonly]="otpSent">
+      </div>
+
+      <!-- Send OTP Button -->
+      <div class="d-grid mb-3" *ngIf="!otpSent">
+        <button
+          type="button"
+          class="btn btn-primary"
+          (click)="sendOtp()">
+          Send OTP
+        </button>
+      </div>
+
+      <!-- OTP Section -->
+      <div *ngIf="otpSent">
+        <div class="mb-3">
+          <label class="form-label">OTP</label>
+          <input
+            type="text"
+            class="form-control"
+            formControlName="otp"
+            placeholder="Enter OTP">
+        </div>
+
+        <div class="d-grid">
+          <button
+            type="button"
+            class="btn btn-success"
+            (click)="verifyOtp()">
+            Verify & Login
+          </button>
+        </div>
+
+        <div class="text-center mt-3">
+          <a href="javascript:void(0)" (click)="resendOtp()">
+            Resend OTP
+          </a>
+        </div>
+      </div>
+
+    </form>
+  </div>
+</div>

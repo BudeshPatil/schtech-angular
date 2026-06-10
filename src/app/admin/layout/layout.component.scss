@@ -1,0 +1,48 @@
+.admin-container{
+  display:flex;
+  height:max-content;
+  min-height:100vh;
+}
+
+.sidebar{
+  width:220px;
+  background:#051a55;
+  color:white;
+  padding:20px;
+}
+
+.sidebar ul{
+  list-style:none;
+  padding:0;
+}
+
+.sidebar li{
+  padding:12px;
+  cursor:pointer;
+}
+
+.sidebar li.active{
+  background:#0c3d97;
+  border-radius:6px;
+}
+
+.content{
+  flex:1;
+  padding:20px;
+  background:#f4f4f4;
+}
+.logout-btn{
+  color: #fff;
+  background-color: rgba(233, 52, 20, 0.959);
+  border-radius: 15px;
+  padding: 10px;
+  text-align: center;
+}
+
+.policy-btn{
+  color: #fff;
+  background-color: rgba(119, 115, 114, 0.959);
+  border-radius: 15px;
+  padding: 10px;
+  text-align: center;
+}

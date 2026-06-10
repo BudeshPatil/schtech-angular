@@ -1,0 +1,23 @@
+<div class="admin-container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <p class="fw-bold">Admin Dashboard</p>
+
+    <ul>
+      <li routerLink="/admin/dashboard" class="policy-btn mb-4" routerLinkActive="active">
+        Policies
+      </li>
+
+      <li (click)="logout()" class="logout-btn">
+        Logout
+      </li>
+    </ul>
+  </div>
+
+  <!-- Right side -->
+  <div class="content">
+    <router-outlet></router-outlet>
+  </div>
+
+</div>
